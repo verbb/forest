@@ -5,8 +5,6 @@
 .ddev/ export-ignore
 .cache/ export-ignore
 docs/ export-ignore
-marketing/ export-ignore
-screenshots/ export-ignore
 tests/ export-ignore
 
 .phpunit* export-ignore

@@ -354,16 +354,16 @@
         },
         {
             "name": "cmixin/business-day",
-            "version": "1.21.2",
+            "version": "1.21.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/kylekatarnls/business-day.git",
-                "reference": "c179bd24cd5d9e87bf2dbf399a87deb3d25df48e"
+                "reference": "e021831f612b4fe93ad4bb944fac528cb597649f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/kylekatarnls/business-day/zipball/c179bd24cd5d9e87bf2dbf399a87deb3d25df48e",
-                "reference": "c179bd24cd5d9e87bf2dbf399a87deb3d25df48e",
+                "url": "https://api.github.com/repos/kylekatarnls/business-day/zipball/e021831f612b4fe93ad4bb944fac528cb597649f",
+                "reference": "e021831f612b4fe93ad4bb944fac528cb597649f",
                 "shasum": ""
             },
             "require": {
@@ -409,7 +409,7 @@
             "description": "Carbon mixin to handle business days",
             "support": {
                 "issues": "https://github.com/kylekatarnls/business-day/issues",
-                "source": "https://github.com/kylekatarnls/business-day/tree/1.21.2"
+                "source": "https://github.com/kylekatarnls/business-day/tree/1.21.3"
             },
             "funding": [
                 {
@@ -421,7 +421,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-03T10:48:21+00:00"
+            "time": "2026-12-08T15:13:38+00:00"
         },
         {
             "name": "commerceguys/addressing",
@@ -3592,16 +3592,16 @@
         },
         {
             "name": "masterminds/html5",
-            "version": "2.12.0",
+            "version": "2.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Masterminds/html5-php.git",
-                "reference": "15e16663bd6f512352209d0e3a789c0a691c0d9b"
+                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/15e16663bd6f512352209d0e3a789c0a691c0d9b",
-                "reference": "15e16663bd6f512352209d0e3a789c0a691c0d9b",
+                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/a0d4fa584963d60c6abef6606e1f11ad91df07fd",
+                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd",
                 "shasum": ""
             },
             "require": {
@@ -3654,9 +3654,9 @@
             ],
             "support": {
                 "issues": "https://github.com/Masterminds/html5-php/issues",
-                "source": "https://github.com/Masterminds/html5-php/tree/2.12.0"
+                "source": "https://github.com/Masterminds/html5-php/tree/2.13.0"
             },
-            "time": "2026-10-25T08:57:58+00:00"
+            "time": "2026-12-08T21:56:46+00:00"
         },
         {
             "name": "mcp/sdk",
@@ -12182,9 +12182,10 @@
             "dist": {
                 "type": "path",
                 "url": "../../..",
-                "reference": "845c81d4e33b1b7d1b323c2809a4d590c58ceeac"
+                "reference": "3d59f79bcb5fb7ffdb8b8ffef2e20c028efa141a"
             },
             "require": {
+                "bacon/bacon-qr-code": "^3.0",
                 "cmixin/business-day": "^1.21",
                 "craftcms/cms": "^5.12.3",
                 "davechild/textstatistics": "^1.0.3",
@@ -12197,7 +12198,7 @@
                 "league/uri": "^7.8.1",
                 "masterminds/html5": "^2.11",
                 "michelf/php-smartypants": "^1.8.1",
-                "mobiledetect/mobiledetectlib": "^4.11",
+                "mobiledetect/mobiledetectlib": "^2.8.47 || ^4.11",
                 "nesbot/carbon": "^2.67 || ^3.8.4",
                 "ozdemirburak/iris": "^4.1.2",
                 "php": "^8.2",
