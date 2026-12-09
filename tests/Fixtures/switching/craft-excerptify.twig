@@ -1,0 +1,2 @@
+{% set body = '<p>Hello <em>beautiful</em> world!</p>' %}
+{{ forest.html_excerpt(body, 12, '', {wordBoundary: true, allowedTags: []})|html_text|trim }}

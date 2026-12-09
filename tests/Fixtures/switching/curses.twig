@@ -1,0 +1,4 @@
+{% set words = ['badword'] %}
+{% set maskCharacter = '*' %}
+{{ forest.profanity_has('b4dword', words) ? 'Review' : 'Clear' }}
+{{ forest.profanity_mask('b4dword', maskCharacter, words) }}

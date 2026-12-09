@@ -1,0 +1,3 @@
+{% set ua = craft.app.request.userAgent ?? '' %}
+{{ forest.device_is('AndroidOS', ua) ? 'Android' : 'Other platform' }}
+{{ forest.device_version('Android', ua, 'float') }}

@@ -1,0 +1,186 @@
+{
+    "expressive/filter": {
+        "one": "item #",
+        "three": "item #"
+    },
+    "expressive/grep": {
+        "one": "ant",
+        "three": "apple"
+    },
+    "expressive/match": 1,
+    "expressive/match-first": "12",
+    "expressive/match-all": 2,
+    "expressive/quote": "price\\.\\$\\(x\\)",
+    "expressive/replace": {
+        "one": "A#a2",
+        "two": "b#b4"
+    },
+    "expressive/callback": "a2 b4",
+    "expressive/callbacks": "A2 b2",
+    "expressive/split": [
+        "one",
+        "two",
+        "three"
+    ],
+    "expressive/diagnostic-filter": 0,
+    "expressive/diagnostic-grep": 0,
+    "expressive/diagnostic-match": 0,
+    "expressive/diagnostic-matchfirst": 0,
+    "expressive/diagnostic-matchall": 0,
+    "expressive/diagnostic-quote": 0,
+    "expressive/diagnostic-replace": 0,
+    "expressive/diagnostic-callback": 0,
+    "expressive/diagnostic-callbackarray": 0,
+    "expressive/diagnostic-split": 0,
+    "regex-replace/0": "",
+    "regex-replace/1": "a1b2",
+    "regex-replace/2": "aNb2",
+    "regex-replace/3": {
+        "x": "A#",
+        "y": "b#"
+    },
+    "regex-replace/4": "abc",
+    "paths/parts-0": {
+        "basename": "photo.final.jpg",
+        "dirname": "/images",
+        "extension": "jpg",
+        "stem": "photo.final"
+    },
+    "paths/basename-0": "photo.final.jpg",
+    "paths/dirname-0": "/images",
+    "paths/parts-1": {
+        "basename": "photo",
+        "dirname": ".",
+        "extension": "",
+        "stem": "photo"
+    },
+    "paths/basename-1": "photo",
+    "paths/dirname-1": ".",
+    "paths/parts-2": {
+        "basename": ".hidden",
+        "dirname": "../images",
+        "extension": "hidden",
+        "stem": ""
+    },
+    "paths/basename-2": ".hidden",
+    "paths/dirname-2": "../images",
+    "paths/parts-3": {
+        "basename": "",
+        "dirname": "/",
+        "extension": "",
+        "stem": ""
+    },
+    "paths/basename-3": "",
+    "paths/dirname-3": "/",
+    "paths/basename-suffix": "photo.final",
+    "paths/option": "jpg",
+    "paths/query-0": {
+        "a": "2",
+        "nested": {
+            "x": "3"
+        },
+        "list": [
+            "4",
+            "5"
+        ]
+    },
+    "paths/query-1": {
+        "name": "Jane Doe",
+        "key_name": "x"
+    },
+    "paths/query-2": [],
+    "paths/extension-0": "/images/photo.webp",
+    "paths/directory-0": "/thumbs/photo.jpg",
+    "paths/suffix-0": "/images/photo@2x.jpg",
+    "paths/extension-1": "images/photo.webp",
+    "paths/directory-1": "/thumbs/photo.jpg",
+    "paths/suffix-1": "images/photo@2x.jpg",
+    "paths/extension-2": "https://example.com/images/photo.webp?download=1#preview",
+    "paths/directory-2": "https://example.com/thumbs/photo.jpg?download=1#preview",
+    "paths/suffix-2": "https://example.com/images/photo@2x.jpg?download=1#preview",
+    "paths/url-components": {
+        "scheme": "https",
+        "host": "example.com",
+        "port": 8443,
+        "user": "name",
+        "pass": "pass",
+        "path": "/a",
+        "query": "b=2",
+        "fragment": "c"
+    },
+    "paths/url-single": "example.com",
+    "email/0": "<div id=\"result\"><p>Write hello@example.com for help.</p></div>",
+    "email/1": "<div id=\"result\"><p><a class=\"mail\" href=\"mailto:hello@example.com?subject=Hello\">Contact us</a></p></div>",
+    "email/2": "<div id=\"result\"><input value=\"hello@example.com\"><textarea>hello@example.com</textarea><script>const x = \"hello@example.com\";</script></div>",
+    "email/3": "<div id=\"result\"><p>Nothing to hide.</p></div>",
+    "collections/map-filter": [
+        "Bea",
+        "Cal"
+    ],
+    "collections/group": {
+        "a": [
+            "Ada",
+            "Cal"
+        ],
+        "b": [
+            "Bea"
+        ]
+    },
+    "collections/key": {
+        "Ada": 2,
+        "Bea": 5,
+        "Cal": 3
+    },
+    "collections/sort": [
+        "Bea",
+        "Cal",
+        "Ada"
+    ],
+    "collections/aggregate": [
+        10,
+        3.3333333333333335,
+        2,
+        5,
+        3
+    ],
+    "collections/chunk": [
+        [
+            "Ada",
+            "Bea"
+        ],
+        [
+            "Cal"
+        ]
+    ],
+    "collections/reduce": 10,
+    "collections/partition": [
+        [
+            "Ada",
+            "Cal"
+        ],
+        [
+            "Bea"
+        ]
+    ],
+    "collections/where": [
+        "Ada",
+        "Cal"
+    ],
+    "collections/first-last": [
+        "Ada",
+        "Cal",
+        true,
+        3
+    ],
+    "collections/json": "[\"Ada\",\"Bea\",\"Cal\"]",
+    "collections/multi-reduce": [
+        3,
+        10
+    ],
+    "collections/variable": [
+        "Ada",
+        "Bea",
+        "Cal"
+    ],
+    "collections/macro": 20
+}

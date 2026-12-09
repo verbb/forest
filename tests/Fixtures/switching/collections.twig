@@ -1,0 +1,3 @@
+{% set rows = [{name: 'Ada', score: 2}, {name: 'Bea', score: 5}, {name: 'Cal', score: 3}] %}
+{% set names = collect(rows).filter(row => row.score > 2).pluck('name').values() %}
+{{ names.join(', ') }}

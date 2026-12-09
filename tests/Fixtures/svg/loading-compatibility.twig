@@ -1,0 +1,15 @@
+{% macro icon(name, paths, attributes={}, title=null, titleId=null) %}
+    {% set markup = '' %}
+    {% for directory in paths %}
+        {% if not markup %}
+            {% set markup = svg(directory ~ '/' ~ name ~ '.svg', sanitize=true, namespace=false) %}
+        {% endif %}
+    {% endfor %}
+    {% if markup %}
+        {% set markup = svg_attributes(markup, {class: 'icon', role: 'img'}|merge(attributes)) %}
+        {% if title %}{% set markup = svg_title(markup, title, titleId) %}{% endif %}
+        {{ markup|raw }}
+    {% else %}
+        <span class="icon-missing" role="img" aria-label="Icon unavailable">!</span>
+    {% endif %}
+{% endmacro %}

@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+## Description: Run an owned PHP 8.2 minimum/current Craft compatibility snapshot.
+## Usage: test-matrix <minimum|current> [Pest arguments or --update-lock]
+## HostExecution: true
+set -euo pipefail
+lane="${1:-}"
+case "$lane" in minimum|current) ;; *) echo 'Choose minimum or current.' >&2; exit 2 ;; esac
+shift
+canonical_root="$DDEV_APPROOT"
+cd "$canonical_root"
+ddev start -y
+ddev exec --raw -- php tests/runtime/matrix.php "$lane"
+cd "$canonical_root/.cache/forest-matrix/$lane"
+# A host custom command inherits the parent project selection.
+unset DDEV_PROJECT DDEV_APPROOT DDEV_SITENAME
+# DDEV otherwise prefers a registered parent over an unregistered nested project.
+ddev start -y
+expected_project="forest-craft5-current-tests"
+if [ "$lane" = minimum ]; then expected_project="forest-craft5-min-tests"; fi
+if [ "$(ddev exec --raw -- printenv DDEV_SITENAME)" != "$expected_project" ]; then
+    echo 'Refusing to run against a different DDEV project. Run ddev start in the snapshot directory and confirm the nested project first.' >&2
+    exit 1
+fi
+status=0
+ddev test "$@" || status=$?
+# Only promote a dependency lock that completed installation and a nonempty suite.
+if [ "$status" -eq 0 ]; then
+    cp tests/runtime/composer.lock "$canonical_root/tests/compatibility/$lane.lock"
+fi
+exit "$status"

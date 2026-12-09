@@ -1,0 +1,25 @@
+{
+    "minimum": {
+        "project": "forest-craft5-min-tests",
+        "php": "8.2",
+        "craft": "5.12.3",
+        "twig": "3.31.1",
+        "packages": {
+            "php-units-of-measure/php-units-of-measure": "2.1.0",
+            "giggsey/libphonenumber-for-php": "8.13.55",
+            "nesbot/carbon": "^2.67",
+            "mobiledetect/mobiledetectlib": "2.8.47"
+        }
+    },
+    "current": {
+        "project": "forest-craft5-current-tests",
+        "php": "8.2",
+        "craft": "5.12.5",
+        "twig": "3.31.1",
+        "packages": {
+            "php-units-of-measure/php-units-of-measure": "2.2.0",
+            "giggsey/libphonenumber-for-php": "9.0.41",
+            "nesbot/carbon": "^3.8.4"
+        }
+    }
+}

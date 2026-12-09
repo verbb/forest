@@ -1,0 +1,3 @@
+{% set conditions = {0: true, card: true, hidden: false} %}
+{% set legacyArguments = ['button', conditions|filter(v => v)|keys|join(' '), 0] %}
+{{ forest.cx(...legacyArguments|filter(v => v)) }}

@@ -1,0 +1,6 @@
+{% set body = '<h1>Start</h1><h3>Detail</h3>' %}
+{% set options = {tags: ['h1','h2','h3'], flat: true, links: false} %}
+{% for row in forest.table_of_contents(body, options) %}
+    <a href="#{{ row.id|url_encode }}">{{ row.text }}</a>
+{% endfor %}
+{{ forest.heading_anchors(body, options: options)|raw }}

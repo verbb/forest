@@ -1,0 +1,3 @@
+{% set rows = [{rank: 3}, {rank: 1}, {rank: 2}] %}
+{% for row in forest.sort_values(rows, 'asort', selector: 'rank') %}{{ row.rank }}{% endfor %}
+{{ rows|sort((a,b) => a.rank <=> b.rank)|map(v => v.rank)|join(', ') }}

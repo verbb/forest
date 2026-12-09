@@ -1,0 +1,2 @@
+{% set markup = '<svg xmlns="http://www.w3.org/2000/svg"><path fill="red"/></svg>' %}
+{{ markup|svg_attributes({class: 'icon', role: 'img'})|svg_recolor('blue')|svg_title('Status', 'status-title')|svg_replace_colors({blue: 'green'})|raw }}

@@ -1,0 +1,2480 @@
+[
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff",
+            "hex"
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff",
+            "hex"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff"
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff",
+            "hexa"
+        ],
+        "expected": "#ff00ffff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff",
+            "hexa"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff",
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff",
+            "hsl"
+        ],
+        "expected": "hsl(300,100%,50%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff",
+            "hsl"
+        ],
+        "expected": [
+            300,
+            100,
+            50
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff",
+            "hsla"
+        ],
+        "expected": "hsla(300,100%,50%,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff",
+            "hsla"
+        ],
+        "expected": [
+            300,
+            100,
+            50,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff",
+            "hsv"
+        ],
+        "expected": "hsv(300,100%,100%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff",
+            "hsv"
+        ],
+        "expected": [
+            300,
+            100,
+            100
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff",
+            "rgb"
+        ],
+        "expected": "rgb(255,0,255)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff",
+            "rgb"
+        ],
+        "expected": [
+            255,
+            0,
+            255
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff",
+            "rgba"
+        ],
+        "expected": "rgba(255,0,255,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff",
+            "rgba"
+        ],
+        "expected": [
+            255,
+            0,
+            255,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff",
+            "cmyk"
+        ],
+        "expected": "cmyk(0,100,0,0)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff",
+            "cmyk"
+        ],
+        "expected": [
+            0,
+            100,
+            0,
+            0
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff",
+            "oklch"
+        ],
+        "expected": "oklch(70.17% 0.3225 328.36)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff",
+            "oklch"
+        ],
+        "expected": [
+            70.17,
+            0.3225,
+            328.36
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff4c",
+            "hex"
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff4c",
+            "hex"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff"
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff4c",
+            "hexa"
+        ],
+        "expected": "#ff00ff4c"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff4c",
+            "hexa"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff",
+            0.3
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff4c",
+            "hsl"
+        ],
+        "expected": "hsl(300,100%,50%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff4c",
+            "hsl"
+        ],
+        "expected": [
+            300,
+            100,
+            50
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff4c",
+            "hsla"
+        ],
+        "expected": "hsla(300,100%,50%,0.3)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff4c",
+            "hsla"
+        ],
+        "expected": [
+            300,
+            100,
+            50,
+            0.3
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff4c",
+            "hsv"
+        ],
+        "expected": "hsv(300,100%,100%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff4c",
+            "hsv"
+        ],
+        "expected": [
+            300,
+            100,
+            100
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff4c",
+            "rgb"
+        ],
+        "expected": "rgb(255,0,255)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff4c",
+            "rgb"
+        ],
+        "expected": [
+            255,
+            0,
+            255
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff4c",
+            "rgba"
+        ],
+        "expected": "rgba(255,0,255,0.3)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff4c",
+            "rgba"
+        ],
+        "expected": [
+            255,
+            0,
+            255,
+            0.3
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff4c",
+            "cmyk"
+        ],
+        "expected": "cmyk(0,100,0,0)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff4c",
+            "cmyk"
+        ],
+        "expected": [
+            0,
+            100,
+            0,
+            0
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "#ff00ff4c",
+            "oklch"
+        ],
+        "expected": "oklch(70.17% 0.3225 328.36)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "#ff00ff4c",
+            "oklch"
+        ],
+        "expected": [
+            70.17,
+            0.3225,
+            328.36
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "hex"
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "hex"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff"
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "hexa"
+        ],
+        "expected": "#ff00ffff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "hexa"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff",
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "hsl"
+        ],
+        "expected": "hsl(300,100%,50%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "hsl"
+        ],
+        "expected": [
+            300,
+            100,
+            50
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "hsla"
+        ],
+        "expected": "hsla(300,100%,50%,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "hsla"
+        ],
+        "expected": [
+            300,
+            100,
+            50,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "hsv"
+        ],
+        "expected": "hsv(300,100%,100%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "hsv"
+        ],
+        "expected": [
+            300,
+            100,
+            100
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "rgb"
+        ],
+        "expected": "rgb(255,0,255)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "rgb"
+        ],
+        "expected": [
+            255,
+            0,
+            255
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "rgba"
+        ],
+        "expected": "rgba(255,0,255,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "rgba"
+        ],
+        "expected": [
+            255,
+            0,
+            255,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "cmyk"
+        ],
+        "expected": "cmyk(0,100,0,0)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "cmyk"
+        ],
+        "expected": [
+            0,
+            100,
+            0,
+            0
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "oklch"
+        ],
+        "expected": "oklch(70.17% 0.3225 328.36)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsl(300, 100%, 50%)",
+            "oklch"
+        ],
+        "expected": [
+            70.17,
+            0.3225,
+            328.36
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "hex"
+        ],
+        "expected": "#ffb2ff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "hex"
+        ],
+        "expected": [
+            "ff",
+            "b2",
+            "ff"
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "hexa"
+        ],
+        "expected": "#ff00ff4d"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "hexa"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff",
+            0.3
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "hsl"
+        ],
+        "expected": "hsl(300,100%,84.9%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "hsl"
+        ],
+        "expected": [
+            300,
+            100,
+            84.9
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "hsla"
+        ],
+        "expected": "hsla(300,100%,50%,0.3)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "hsla"
+        ],
+        "expected": [
+            300,
+            100,
+            50,
+            0.3
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "hsv"
+        ],
+        "expected": "hsv(300,30%,100%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "hsv"
+        ],
+        "expected": [
+            300,
+            30,
+            100
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "rgb"
+        ],
+        "expected": "rgb(255,178,255)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "rgb"
+        ],
+        "expected": [
+            255,
+            178,
+            255
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "rgba"
+        ],
+        "expected": "rgba(255,0,255,0.3)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "rgba"
+        ],
+        "expected": [
+            255,
+            0,
+            255,
+            0.3
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "cmyk"
+        ],
+        "expected": "cmyk(0,30,0,0)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "cmyk"
+        ],
+        "expected": [
+            0,
+            30,
+            0,
+            0
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "oklch"
+        ],
+        "expected": "oklch(86.08% 0.1324 326.65)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsla(300, 100%, 50%, 0.3)",
+            "oklch"
+        ],
+        "expected": [
+            86.08,
+            0.1324,
+            326.65
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "hex"
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "hex"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff"
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "hexa"
+        ],
+        "expected": "#ff00ffff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "hexa"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff",
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "hsl"
+        ],
+        "expected": "hsl(300,100%,50%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "hsl"
+        ],
+        "expected": [
+            300,
+            100,
+            50
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "hsla"
+        ],
+        "expected": "hsla(300,100%,50%,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "hsla"
+        ],
+        "expected": [
+            300,
+            100,
+            50,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "hsv"
+        ],
+        "expected": "hsv(300,100%,100%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "hsv"
+        ],
+        "expected": [
+            300,
+            100,
+            100
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "rgb"
+        ],
+        "expected": "rgb(255,0,255)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "rgb"
+        ],
+        "expected": [
+            255,
+            0,
+            255
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "rgba"
+        ],
+        "expected": "rgba(255,0,255,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "rgba"
+        ],
+        "expected": [
+            255,
+            0,
+            255,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "cmyk"
+        ],
+        "expected": "cmyk(0,100,0,0)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "cmyk"
+        ],
+        "expected": [
+            0,
+            100,
+            0,
+            0
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "oklch"
+        ],
+        "expected": "oklch(70.17% 0.3225 328.36)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "hsv(300, 100%, 100%)",
+            "oklch"
+        ],
+        "expected": [
+            70.17,
+            0.3225,
+            328.36
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "hex"
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "hex"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff"
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "hexa"
+        ],
+        "expected": "#ff00ffff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "hexa"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff",
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "hsl"
+        ],
+        "expected": "hsl(300,100%,50%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "hsl"
+        ],
+        "expected": [
+            300,
+            100,
+            50
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "hsla"
+        ],
+        "expected": "hsla(300,100%,50%,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "hsla"
+        ],
+        "expected": [
+            300,
+            100,
+            50,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "hsv"
+        ],
+        "expected": "hsv(300,100%,100%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "hsv"
+        ],
+        "expected": [
+            300,
+            100,
+            100
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "rgb"
+        ],
+        "expected": "rgb(255,0,255)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "rgb"
+        ],
+        "expected": [
+            255,
+            0,
+            255
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "rgba"
+        ],
+        "expected": "rgba(255,0,255,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "rgba"
+        ],
+        "expected": [
+            255,
+            0,
+            255,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "cmyk"
+        ],
+        "expected": "cmyk(0,100,0,0)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "cmyk"
+        ],
+        "expected": [
+            0,
+            100,
+            0,
+            0
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "oklch"
+        ],
+        "expected": "oklch(70.17% 0.3225 328.36)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgb(255, 0, 255)",
+            "oklch"
+        ],
+        "expected": [
+            70.17,
+            0.3225,
+            328.36
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "hex"
+        ],
+        "expected": "#ffaaff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "hex"
+        ],
+        "expected": [
+            "ff",
+            "aa",
+            "ff"
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "hexa"
+        ],
+        "expected": "#ff00ff54"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "hexa"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff",
+            0.33
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "hsl"
+        ],
+        "expected": "hsl(300,100%,83.3%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "hsl"
+        ],
+        "expected": [
+            300,
+            100,
+            83.3
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "hsla"
+        ],
+        "expected": "hsla(300,100%,50%,0.33)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "hsla"
+        ],
+        "expected": [
+            300,
+            100,
+            50,
+            0.33
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "hsv"
+        ],
+        "expected": "hsv(300,33%,100%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "hsv"
+        ],
+        "expected": [
+            300,
+            33,
+            100
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "rgb"
+        ],
+        "expected": "rgb(255,170,255)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "rgb"
+        ],
+        "expected": [
+            255,
+            170,
+            255
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "rgba"
+        ],
+        "expected": "rgba(255,0,255,0.33)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "rgba"
+        ],
+        "expected": [
+            255,
+            0,
+            255,
+            0.33
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "cmyk"
+        ],
+        "expected": "cmyk(0,33,0,0)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "cmyk"
+        ],
+        "expected": [
+            0,
+            33,
+            0,
+            0
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "oklch"
+        ],
+        "expected": "oklch(84.79% 0.1461 326.77)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "rgba(255, 0, 255, 0.33)",
+            "oklch"
+        ],
+        "expected": [
+            84.79,
+            0.1461,
+            326.77
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "hex"
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "hex"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff"
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "hexa"
+        ],
+        "expected": "#ff00ffff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "hexa"
+        ],
+        "expected": [
+            "ff",
+            "00",
+            "ff",
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "hsl"
+        ],
+        "expected": "hsl(300,100%,50%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "hsl"
+        ],
+        "expected": [
+            300,
+            100,
+            50
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "hsla"
+        ],
+        "expected": "hsla(300,100%,50%,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "hsla"
+        ],
+        "expected": [
+            300,
+            100,
+            50,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "hsv"
+        ],
+        "expected": "hsv(300,100%,100%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "hsv"
+        ],
+        "expected": [
+            300,
+            100,
+            100
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "rgb"
+        ],
+        "expected": "rgb(255,0,255)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "rgb"
+        ],
+        "expected": [
+            255,
+            0,
+            255
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "rgba"
+        ],
+        "expected": "rgba(255,0,255,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "rgba"
+        ],
+        "expected": [
+            255,
+            0,
+            255,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "cmyk"
+        ],
+        "expected": "cmyk(0,100,0,0)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "cmyk"
+        ],
+        "expected": [
+            0,
+            100,
+            0,
+            0
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "oklch"
+        ],
+        "expected": "oklch(70.17% 0.3225 328.36)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "cmyk(0, 100, 0, 0)",
+            "oklch"
+        ],
+        "expected": [
+            70.17,
+            0.3225,
+            328.36
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "hex"
+        ],
+        "expected": "#955be3"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "hex"
+        ],
+        "expected": [
+            "95",
+            "5b",
+            "e3"
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "hexa"
+        ],
+        "expected": "#955be3ff"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "hexa"
+        ],
+        "expected": [
+            "95",
+            "5b",
+            "e3",
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "hsl"
+        ],
+        "expected": "hsl(265.6,70.8%,62.4%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "hsl"
+        ],
+        "expected": [
+            265.6,
+            70.8,
+            62.4
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "hsla"
+        ],
+        "expected": "hsla(265.6,70.8%,62.4%,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "hsla"
+        ],
+        "expected": [
+            265.6,
+            70.8,
+            62.4,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "hsv"
+        ],
+        "expected": "hsv(266,60%,89%)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "hsv"
+        ],
+        "expected": [
+            266,
+            60,
+            89
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "rgb"
+        ],
+        "expected": "rgb(149,91,227)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "rgb"
+        ],
+        "expected": [
+            149,
+            91,
+            227
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "rgba"
+        ],
+        "expected": "rgba(149,91,227,1)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "rgba"
+        ],
+        "expected": [
+            149,
+            91,
+            227,
+            1
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "cmyk"
+        ],
+        "expected": "cmyk(34,60,0,11)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "cmyk"
+        ],
+        "expected": [
+            34,
+            60,
+            0,
+            11
+        ]
+    },
+    {
+        "method": "color",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "oklch"
+        ],
+        "expected": "oklch(60% 0.2 300)"
+    },
+    {
+        "method": "colorComponents",
+        "arguments": [
+            "oklch(60, 0.2, 300)",
+            "oklch"
+        ],
+        "expected": [
+            60,
+            0.2,
+            300
+        ]
+    },
+    {
+        "method": "saturate",
+        "arguments": [
+            "#ff00ff",
+            0
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "saturate",
+        "arguments": [
+            "#ff00ff",
+            20
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "saturate",
+        "arguments": [
+            "#ff00ff",
+            100
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "desaturate",
+        "arguments": [
+            "#ff00ff",
+            0
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "desaturate",
+        "arguments": [
+            "#ff00ff",
+            20
+        ],
+        "expected": "#e61ae6"
+    },
+    {
+        "method": "desaturate",
+        "arguments": [
+            "#ff00ff",
+            100
+        ],
+        "expected": "#808080"
+    },
+    {
+        "method": "lighten",
+        "arguments": [
+            "#ff00ff",
+            0
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "lighten",
+        "arguments": [
+            "#ff00ff",
+            20
+        ],
+        "expected": "#ff66ff"
+    },
+    {
+        "method": "lighten",
+        "arguments": [
+            "#ff00ff",
+            100
+        ],
+        "expected": "#ffffff"
+    },
+    {
+        "method": "darken",
+        "arguments": [
+            "#ff00ff",
+            0
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "darken",
+        "arguments": [
+            "#ff00ff",
+            20
+        ],
+        "expected": "#990099"
+    },
+    {
+        "method": "darken",
+        "arguments": [
+            "#ff00ff",
+            100
+        ],
+        "expected": "#000000"
+    },
+    {
+        "method": "brighten",
+        "arguments": [
+            "#ff00ff",
+            0
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "brighten",
+        "arguments": [
+            "#ff00ff",
+            20
+        ],
+        "expected": "#ff33ff"
+    },
+    {
+        "method": "brighten",
+        "arguments": [
+            "#ff00ff",
+            100
+        ],
+        "expected": "#ffffff"
+    },
+    {
+        "method": "mix",
+        "arguments": [
+            "#ff00ff",
+            "#123456",
+            0
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "mix",
+        "arguments": [
+            "#ff00ff",
+            "#123456",
+            20
+        ],
+        "expected": "#d00add"
+    },
+    {
+        "method": "mix",
+        "arguments": [
+            "#ff00ff",
+            "#123456",
+            100
+        ],
+        "expected": "#123456"
+    },
+    {
+        "method": "tint",
+        "arguments": [
+            "#ff00ff",
+            0
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "tint",
+        "arguments": [
+            "#ff00ff",
+            20
+        ],
+        "expected": "#ff33ff"
+    },
+    {
+        "method": "tint",
+        "arguments": [
+            "#ff00ff",
+            100
+        ],
+        "expected": "#ffffff"
+    },
+    {
+        "method": "shade",
+        "arguments": [
+            "#ff00ff",
+            0
+        ],
+        "expected": "#ff00ff"
+    },
+    {
+        "method": "shade",
+        "arguments": [
+            "#ff00ff",
+            20
+        ],
+        "expected": "#cc00cc"
+    },
+    {
+        "method": "shade",
+        "arguments": [
+            "#ff00ff",
+            100
+        ],
+        "expected": "#000000"
+    },
+    {
+        "method": "fade",
+        "arguments": [
+            "#ff00ff",
+            0.0
+        ],
+        "expected": "rgba(255,0,255,0)"
+    },
+    {
+        "method": "fade",
+        "arguments": [
+            "#ff00ff",
+            0.2
+        ],
+        "expected": "rgba(255,0,255,0.2)"
+    },
+    {
+        "method": "fade",
+        "arguments": [
+            "#ff00ff",
+            1.0
+        ],
+        "expected": "rgba(255,0,255,1)"
+    },
+    {
+        "method": "fadeIn",
+        "arguments": [
+            "#ff00ff",
+            0.0
+        ],
+        "expected": "rgba(255,0,255,1)"
+    },
+    {
+        "method": "fadeIn",
+        "arguments": [
+            "#ff00ff",
+            0.2
+        ],
+        "expected": "rgba(255,0,255,1)"
+    },
+    {
+        "method": "fadeIn",
+        "arguments": [
+            "#ff00ff",
+            1.0
+        ],
+        "expected": "rgba(255,0,255,1)"
+    },
+    {
+        "method": "fadeOut",
+        "arguments": [
+            "#ff00ff",
+            0.0
+        ],
+        "expected": "rgba(255,0,255,1)"
+    },
+    {
+        "method": "fadeOut",
+        "arguments": [
+            "#ff00ff",
+            0.2
+        ],
+        "expected": "rgba(255,0,255,0.8)"
+    },
+    {
+        "method": "fadeOut",
+        "arguments": [
+            "#ff00ff",
+            1.0
+        ],
+        "expected": "rgba(255,0,255,0)"
+    },
+    {
+        "method": "grayscale",
+        "arguments": [
+            "#ff00ff"
+        ],
+        "expected": "#808080"
+    },
+    {
+        "method": "saturate",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0
+        ],
+        "expected": "rgba(187,196,205,1)"
+    },
+    {
+        "method": "saturate",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            20
+        ],
+        "expected": "rgba(175,196,217,1)"
+    },
+    {
+        "method": "saturate",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            100
+        ],
+        "expected": "rgba(137,196,255,1)"
+    },
+    {
+        "method": "desaturate",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0
+        ],
+        "expected": "rgba(187,196,205,1)"
+    },
+    {
+        "method": "desaturate",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            20
+        ],
+        "expected": "rgba(196,196,196,1)"
+    },
+    {
+        "method": "desaturate",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            100
+        ],
+        "expected": "rgba(196,196,196,1)"
+    },
+    {
+        "method": "lighten",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0
+        ],
+        "expected": "rgba(187,196,205,1)"
+    },
+    {
+        "method": "lighten",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            20
+        ],
+        "expected": "rgba(246,247,248,1)"
+    },
+    {
+        "method": "lighten",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            100
+        ],
+        "expected": "rgba(255,255,255,1)"
+    },
+    {
+        "method": "darken",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0
+        ],
+        "expected": "rgba(187,196,205,1)"
+    },
+    {
+        "method": "darken",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            20
+        ],
+        "expected": "rgba(128,145,162,1)"
+    },
+    {
+        "method": "darken",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            100
+        ],
+        "expected": "rgba(0,0,0,1)"
+    },
+    {
+        "method": "brighten",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0
+        ],
+        "expected": "rgba(187,196,205,1)"
+    },
+    {
+        "method": "brighten",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            20
+        ],
+        "expected": "rgba(238,247,255,1)"
+    },
+    {
+        "method": "brighten",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            100
+        ],
+        "expected": "rgba(255,255,255,1)"
+    },
+    {
+        "method": "mix",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            "#123456",
+            0
+        ],
+        "expected": "rgba(187,196,205,1)"
+    },
+    {
+        "method": "mix",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            "#123456",
+            20
+        ],
+        "expected": "rgba(153,167,181,1)"
+    },
+    {
+        "method": "mix",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            "#123456",
+            100
+        ],
+        "expected": "rgba(18,52,86,1)"
+    },
+    {
+        "method": "tint",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0
+        ],
+        "expected": "rgba(187,196,205,1)"
+    },
+    {
+        "method": "tint",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            20
+        ],
+        "expected": "rgba(201,208,215,1)"
+    },
+    {
+        "method": "tint",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            100
+        ],
+        "expected": "rgba(255,255,255,1)"
+    },
+    {
+        "method": "shade",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0
+        ],
+        "expected": "rgba(187,196,205,1)"
+    },
+    {
+        "method": "shade",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            20
+        ],
+        "expected": "rgba(150,157,164,1)"
+    },
+    {
+        "method": "shade",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            100
+        ],
+        "expected": "rgba(0,0,0,1)"
+    },
+    {
+        "method": "fade",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0.0
+        ],
+        "expected": "rgba(30,60,90,0)"
+    },
+    {
+        "method": "fade",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0.2
+        ],
+        "expected": "rgba(30,60,90,0.2)"
+    },
+    {
+        "method": "fade",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            1.0
+        ],
+        "expected": "rgba(30,60,90,1)"
+    },
+    {
+        "method": "fadeIn",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0.0
+        ],
+        "expected": "rgba(30,60,90,0.3)"
+    },
+    {
+        "method": "fadeIn",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0.2
+        ],
+        "expected": "rgba(30,60,90,0.5)"
+    },
+    {
+        "method": "fadeIn",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            1.0
+        ],
+        "expected": "rgba(30,60,90,1)"
+    },
+    {
+        "method": "fadeOut",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0.0
+        ],
+        "expected": "rgba(30,60,90,0.3)"
+    },
+    {
+        "method": "fadeOut",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            0.2
+        ],
+        "expected": "rgba(30,60,90,0.1)"
+    },
+    {
+        "method": "fadeOut",
+        "arguments": [
+            "rgba(30,60,90,0.3)",
+            1.0
+        ],
+        "expected": "rgba(30,60,90,0)"
+    },
+    {
+        "method": "grayscale",
+        "arguments": [
+            "rgba(30,60,90,0.3)"
+        ],
+        "expected": "rgba(196,196,196,1)"
+    },
+    {
+        "method": "saturate",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0
+        ],
+        "expected": "hsl(210,50%,50%)"
+    },
+    {
+        "method": "saturate",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            20
+        ],
+        "expected": "hsl(210,70%,50%)"
+    },
+    {
+        "method": "saturate",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            100
+        ],
+        "expected": "hsl(210,100%,50%)"
+    },
+    {
+        "method": "desaturate",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0
+        ],
+        "expected": "hsl(210,50%,50%)"
+    },
+    {
+        "method": "desaturate",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            20
+        ],
+        "expected": "hsl(210,30%,50%)"
+    },
+    {
+        "method": "desaturate",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            100
+        ],
+        "expected": "hsl(210,0%,50%)"
+    },
+    {
+        "method": "lighten",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0
+        ],
+        "expected": "hsl(210,50%,50%)"
+    },
+    {
+        "method": "lighten",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            20
+        ],
+        "expected": "hsl(210,50%,70%)"
+    },
+    {
+        "method": "lighten",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            100
+        ],
+        "expected": "hsl(210,50%,100%)"
+    },
+    {
+        "method": "darken",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0
+        ],
+        "expected": "hsl(210,50%,50%)"
+    },
+    {
+        "method": "darken",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            20
+        ],
+        "expected": "hsl(210,50%,30%)"
+    },
+    {
+        "method": "darken",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            100
+        ],
+        "expected": "hsl(210,50%,0%)"
+    },
+    {
+        "method": "brighten",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0
+        ],
+        "expected": "hsl(209.8,49.8%,50%)"
+    },
+    {
+        "method": "brighten",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            20
+        ],
+        "expected": "hsl(209.8,83%,70%)"
+    },
+    {
+        "method": "brighten",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            100
+        ],
+        "expected": "hsl(0,0%,100%)"
+    },
+    {
+        "method": "mix",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            "#123456",
+            0
+        ],
+        "expected": "hsl(209.8,49.8%,50%)"
+    },
+    {
+        "method": "mix",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            "#123456",
+            20
+        ],
+        "expected": "hsl(209.7,51.1%,44.1%)"
+    },
+    {
+        "method": "mix",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            "#123456",
+            100
+        ],
+        "expected": "hsl(210,65.4%,20.4%)"
+    },
+    {
+        "method": "tint",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0
+        ],
+        "expected": "hsl(209.8,49.8%,50%)"
+    },
+    {
+        "method": "tint",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            20
+        ],
+        "expected": "hsl(210,50%,60%)"
+    },
+    {
+        "method": "tint",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            100
+        ],
+        "expected": "hsl(0,0%,100%)"
+    },
+    {
+        "method": "shade",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0
+        ],
+        "expected": "hsl(209.8,49.8%,50%)"
+    },
+    {
+        "method": "shade",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            20
+        ],
+        "expected": "hsl(210,50%,40%)"
+    },
+    {
+        "method": "shade",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            100
+        ],
+        "expected": "hsl(0,0%,0%)"
+    },
+    {
+        "method": "fade",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0.0
+        ],
+        "expected": "hsla(210,50%,50%,0)"
+    },
+    {
+        "method": "fade",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0.2
+        ],
+        "expected": "hsla(210,50%,50%,0.2)"
+    },
+    {
+        "method": "fade",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            1.0
+        ],
+        "expected": "hsla(210,50%,50%,1)"
+    },
+    {
+        "method": "fadeIn",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0.0
+        ],
+        "expected": "hsla(210,50%,50%,1)"
+    },
+    {
+        "method": "fadeIn",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0.2
+        ],
+        "expected": "hsla(210,50%,50%,1)"
+    },
+    {
+        "method": "fadeIn",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            1.0
+        ],
+        "expected": "hsla(210,50%,50%,1)"
+    },
+    {
+        "method": "fadeOut",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0.0
+        ],
+        "expected": "hsla(210,50%,50%,1)"
+    },
+    {
+        "method": "fadeOut",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            0.2
+        ],
+        "expected": "hsla(210,50%,50%,0.8)"
+    },
+    {
+        "method": "fadeOut",
+        "arguments": [
+            "hsl(210,50%,50%)",
+            1.0
+        ],
+        "expected": "hsla(210,50%,50%,0)"
+    },
+    {
+        "method": "grayscale",
+        "arguments": [
+            "hsl(210,50%,50%)"
+        ],
+        "expected": "hsl(210,0%,50%)"
+    }
+]

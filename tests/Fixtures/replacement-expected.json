@@ -1,0 +1,1015 @@
+{
+    "device-detect\/0\/isMobile": false,
+    "device-detect\/0\/isTablet": false,
+    "device-detect\/0\/isPhone": false,
+    "device-detect\/0\/isiPad": false,
+    "device-detect\/0\/isiOS": false,
+    "device-detect\/0\/isiPadOS": false,
+    "device-detect\/0\/isAndroidOS": false,
+    "device-detect\/0\/getUserAgent": "",
+    "mobile-detect\/0\/isMobile": false,
+    "mobile-detect\/0\/isTablet": false,
+    "mobile-detect\/0\/isPhone": false,
+    "mobile-detect\/0\/is-iOS": false,
+    "mobile-detect\/0\/is-AndroidOS": false,
+    "mobile-detect\/0\/is-Chrome": false,
+    "mobile-detect\/0\/is-Safari": false,
+    "mobile-detect\/0\/is-Bot": false,
+    "mobile-detect\/0\/is-unknown": false,
+    "mobile-detect\/0\/version-iOS-text": false,
+    "mobile-detect\/0\/version-iOS-float": false,
+    "mobile-detect\/0\/version-Android-text": false,
+    "mobile-detect\/0\/version-Android-float": false,
+    "mobile-detect\/0\/version-Chrome-text": false,
+    "mobile-detect\/0\/version-Chrome-float": false,
+    "mobile-detect\/0\/version-Version-text": false,
+    "mobile-detect\/0\/version-Version-float": false,
+    "mobile-detect\/0\/match": false,
+    "mobile-detect\/0\/UA-headers": [
+        "",
+        {
+            "HTTP_X_CUSTOM": "test"
+        }
+    ],
+    "device-detect\/1\/isMobile": false,
+    "device-detect\/1\/isTablet": false,
+    "device-detect\/1\/isPhone": false,
+    "device-detect\/1\/isiPad": false,
+    "device-detect\/1\/isiOS": false,
+    "device-detect\/1\/isiPadOS": false,
+    "device-detect\/1\/isAndroidOS": false,
+    "device-detect\/1\/getUserAgent": "Unknown client",
+    "mobile-detect\/1\/isMobile": false,
+    "mobile-detect\/1\/isTablet": false,
+    "mobile-detect\/1\/isPhone": false,
+    "mobile-detect\/1\/is-iOS": false,
+    "mobile-detect\/1\/is-AndroidOS": false,
+    "mobile-detect\/1\/is-Chrome": false,
+    "mobile-detect\/1\/is-Safari": false,
+    "mobile-detect\/1\/is-Bot": false,
+    "mobile-detect\/1\/is-unknown": false,
+    "mobile-detect\/1\/version-iOS-text": false,
+    "mobile-detect\/1\/version-iOS-float": false,
+    "mobile-detect\/1\/version-Android-text": false,
+    "mobile-detect\/1\/version-Android-float": false,
+    "mobile-detect\/1\/version-Chrome-text": false,
+    "mobile-detect\/1\/version-Chrome-float": false,
+    "mobile-detect\/1\/version-Version-text": false,
+    "mobile-detect\/1\/version-Version-float": false,
+    "mobile-detect\/1\/match": false,
+    "mobile-detect\/1\/UA-headers": [
+        "Unknown client",
+        {
+            "HTTP_X_CUSTOM": "test"
+        }
+    ],
+    "device-detect\/2\/isMobile": true,
+    "device-detect\/2\/isTablet": false,
+    "device-detect\/2\/isPhone": true,
+    "device-detect\/2\/isiPad": false,
+    "device-detect\/2\/isiOS": true,
+    "device-detect\/2\/isiPadOS": false,
+    "device-detect\/2\/isAndroidOS": false,
+    "device-detect\/2\/getUserAgent": "Mozilla\/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit\/605.1.15 Version\/17.0 Mobile\/15E148 Safari\/604.1",
+    "mobile-detect\/2\/isMobile": true,
+    "mobile-detect\/2\/isTablet": false,
+    "mobile-detect\/2\/isPhone": true,
+    "mobile-detect\/2\/is-iOS": true,
+    "mobile-detect\/2\/is-AndroidOS": false,
+    "mobile-detect\/2\/is-Chrome": false,
+    "mobile-detect\/2\/is-Safari": true,
+    "mobile-detect\/2\/is-Bot": false,
+    "mobile-detect\/2\/is-unknown": false,
+    "mobile-detect\/2\/version-iOS-text": "17_0",
+    "mobile-detect\/2\/version-iOS-float": 17.0,
+    "mobile-detect\/2\/version-Android-text": false,
+    "mobile-detect\/2\/version-Android-float": false,
+    "mobile-detect\/2\/version-Chrome-text": false,
+    "mobile-detect\/2\/version-Chrome-float": false,
+    "mobile-detect\/2\/version-Version-text": "17.0",
+    "mobile-detect\/2\/version-Version-float": 17.0,
+    "mobile-detect\/2\/match": true,
+    "mobile-detect\/2\/UA-headers": [
+        "Mozilla\/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit\/605.1.15 Version\/17.0 Mobile\/15E148 Safari\/604.1",
+        {
+            "HTTP_X_CUSTOM": "test"
+        }
+    ],
+    "device-detect\/3\/isMobile": true,
+    "device-detect\/3\/isTablet": true,
+    "device-detect\/3\/isPhone": false,
+    "device-detect\/3\/isiPad": true,
+    "device-detect\/3\/isiOS": true,
+    "device-detect\/3\/isiPadOS": false,
+    "device-detect\/3\/isAndroidOS": false,
+    "device-detect\/3\/getUserAgent": "Mozilla\/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit\/605.1.15 Version\/16.4 Mobile\/15E148 Safari\/604.1",
+    "mobile-detect\/3\/isMobile": true,
+    "mobile-detect\/3\/isTablet": true,
+    "mobile-detect\/3\/isPhone": false,
+    "mobile-detect\/3\/is-iOS": true,
+    "mobile-detect\/3\/is-AndroidOS": false,
+    "mobile-detect\/3\/is-Chrome": false,
+    "mobile-detect\/3\/is-Safari": true,
+    "mobile-detect\/3\/is-Bot": false,
+    "mobile-detect\/3\/is-unknown": false,
+    "mobile-detect\/3\/version-iOS-text": "16_4",
+    "mobile-detect\/3\/version-iOS-float": 16.4,
+    "mobile-detect\/3\/version-Android-text": false,
+    "mobile-detect\/3\/version-Android-float": false,
+    "mobile-detect\/3\/version-Chrome-text": false,
+    "mobile-detect\/3\/version-Chrome-float": false,
+    "mobile-detect\/3\/version-Version-text": "16.4",
+    "mobile-detect\/3\/version-Version-float": 16.4,
+    "mobile-detect\/3\/match": false,
+    "mobile-detect\/3\/UA-headers": [
+        "Mozilla\/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit\/605.1.15 Version\/16.4 Mobile\/15E148 Safari\/604.1",
+        {
+            "HTTP_X_CUSTOM": "test"
+        }
+    ],
+    "device-detect\/4\/isMobile": true,
+    "device-detect\/4\/isTablet": false,
+    "device-detect\/4\/isPhone": true,
+    "device-detect\/4\/isiPad": false,
+    "device-detect\/4\/isiOS": false,
+    "device-detect\/4\/isiPadOS": false,
+    "device-detect\/4\/isAndroidOS": true,
+    "device-detect\/4\/getUserAgent": "Mozilla\/5.0 (Linux; Android 13; Pixel 7) AppleWebKit\/537.36 Chrome\/110.0.0.0 Mobile Safari\/537.36",
+    "mobile-detect\/4\/isMobile": true,
+    "mobile-detect\/4\/isTablet": false,
+    "mobile-detect\/4\/isPhone": true,
+    "mobile-detect\/4\/is-iOS": false,
+    "mobile-detect\/4\/is-AndroidOS": true,
+    "mobile-detect\/4\/is-Chrome": true,
+    "mobile-detect\/4\/is-Safari": false,
+    "mobile-detect\/4\/is-Bot": false,
+    "mobile-detect\/4\/is-unknown": false,
+    "mobile-detect\/4\/version-iOS-text": false,
+    "mobile-detect\/4\/version-iOS-float": false,
+    "mobile-detect\/4\/version-Android-text": "13",
+    "mobile-detect\/4\/version-Android-float": 13.0,
+    "mobile-detect\/4\/version-Chrome-text": "110.0.0.0",
+    "mobile-detect\/4\/version-Chrome-float": 110.0,
+    "mobile-detect\/4\/version-Version-text": false,
+    "mobile-detect\/4\/version-Version-float": false,
+    "mobile-detect\/4\/match": true,
+    "mobile-detect\/4\/UA-headers": [
+        "Mozilla\/5.0 (Linux; Android 13; Pixel 7) AppleWebKit\/537.36 Chrome\/110.0.0.0 Mobile Safari\/537.36",
+        {
+            "HTTP_X_CUSTOM": "test"
+        }
+    ],
+    "device-detect\/5\/isMobile": false,
+    "device-detect\/5\/isTablet": false,
+    "device-detect\/5\/isPhone": false,
+    "device-detect\/5\/isiPad": false,
+    "device-detect\/5\/isiOS": false,
+    "device-detect\/5\/isiPadOS": false,
+    "device-detect\/5\/isAndroidOS": false,
+    "device-detect\/5\/getUserAgent": "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 Chrome\/120.0.0.0 Safari\/537.36",
+    "mobile-detect\/5\/isMobile": false,
+    "mobile-detect\/5\/isTablet": false,
+    "mobile-detect\/5\/isPhone": false,
+    "mobile-detect\/5\/is-iOS": false,
+    "mobile-detect\/5\/is-AndroidOS": false,
+    "mobile-detect\/5\/is-Chrome": false,
+    "mobile-detect\/5\/is-Safari": false,
+    "mobile-detect\/5\/is-Bot": false,
+    "mobile-detect\/5\/is-unknown": false,
+    "mobile-detect\/5\/version-iOS-text": false,
+    "mobile-detect\/5\/version-iOS-float": false,
+    "mobile-detect\/5\/version-Android-text": false,
+    "mobile-detect\/5\/version-Android-float": false,
+    "mobile-detect\/5\/version-Chrome-text": "120.0.0.0",
+    "mobile-detect\/5\/version-Chrome-float": 120.0,
+    "mobile-detect\/5\/version-Version-text": false,
+    "mobile-detect\/5\/version-Version-float": false,
+    "mobile-detect\/5\/match": false,
+    "mobile-detect\/5\/UA-headers": [
+        "Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 Chrome\/120.0.0.0 Safari\/537.36",
+        {
+            "HTTP_X_CUSTOM": "test"
+        }
+    ],
+    "device-detect\/6\/isMobile": false,
+    "device-detect\/6\/isTablet": false,
+    "device-detect\/6\/isPhone": false,
+    "device-detect\/6\/isiPad": false,
+    "device-detect\/6\/isiOS": false,
+    "device-detect\/6\/isiPadOS": false,
+    "device-detect\/6\/isAndroidOS": false,
+    "device-detect\/6\/getUserAgent": "Mozilla\/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit\/605.1.15 Version\/17.0 Safari\/605.1.15",
+    "mobile-detect\/6\/isMobile": false,
+    "mobile-detect\/6\/isTablet": false,
+    "mobile-detect\/6\/isPhone": false,
+    "mobile-detect\/6\/is-iOS": false,
+    "mobile-detect\/6\/is-AndroidOS": false,
+    "mobile-detect\/6\/is-Chrome": false,
+    "mobile-detect\/6\/is-Safari": false,
+    "mobile-detect\/6\/is-Bot": false,
+    "mobile-detect\/6\/is-unknown": false,
+    "mobile-detect\/6\/version-iOS-text": "X",
+    "mobile-detect\/6\/version-iOS-float": 0.0,
+    "mobile-detect\/6\/version-Android-text": false,
+    "mobile-detect\/6\/version-Android-float": false,
+    "mobile-detect\/6\/version-Chrome-text": false,
+    "mobile-detect\/6\/version-Chrome-float": false,
+    "mobile-detect\/6\/version-Version-text": "17.0",
+    "mobile-detect\/6\/version-Version-float": 17.0,
+    "mobile-detect\/6\/match": false,
+    "mobile-detect\/6\/UA-headers": [
+        "Mozilla\/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit\/605.1.15 Version\/17.0 Safari\/605.1.15",
+        {
+            "HTTP_X_CUSTOM": "test"
+        }
+    ],
+    "mobile-detect\/getVersion": "4.11.0",
+    "mobile-detect\/getMobileHeaders": {
+        "HTTP_ACCEPT": {
+            "matches": [
+                "application\/x-obml2d",
+                "application\/vnd.rim.html",
+                "text\/vnd.wap.wml",
+                "application\/vnd.wap.xhtml+xml"
+            ]
+        },
+        "HTTP_X_WAP_PROFILE": null,
+        "HTTP_X_WAP_CLIENTID": null,
+        "HTTP_WAP_CONNECTION": null,
+        "HTTP_PROFILE": null,
+        "HTTP_X_OPERAMINI_PHONE_UA": null,
+        "HTTP_X_NOKIA_GATEWAY_ID": null,
+        "HTTP_X_ORANGE_ID": null,
+        "HTTP_X_VODAFONE_3GPDPCONTEXT": null,
+        "HTTP_X_HUAWEI_USERID": null,
+        "HTTP_UA_OS": null,
+        "HTTP_X_MOBILE_GATEWAY": null,
+        "HTTP_X_ATT_DEVICEID": null,
+        "HTTP_UA_CPU": {
+            "matches": [
+                "ARM"
+            ]
+        },
+        "Sec-CH-UA-Mobile": {
+            "matches": [
+                "?1"
+            ]
+        }
+    },
+    "mobile-detect\/getCloudFrontHeaders": [
+        "HTTP_CLOUDFRONT_IS_MOBILE_VIEWER",
+        "HTTP_CLOUDFRONT_IS_TABLET_VIEWER",
+        "HTTP_CLOUDFRONT_IS_DESKTOP_VIEWER"
+    ],
+    "mobile-detect\/headers-0": [
+        true,
+        false,
+        true,
+        "Amazon CloudFront"
+    ],
+    "mobile-detect\/headers-1": [
+        false,
+        true,
+        false,
+        "Amazon CloudFront"
+    ],
+    "mobile-detect\/headers-2": [
+        false,
+        false,
+        false,
+        ""
+    ],
+    "mobile-detect\/headers-3": [
+        true,
+        false,
+        true,
+        "Mozilla\/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit\/605.1.15 Version\/17.0 Mobile\/15E148 Safari\/604.1"
+    ],
+    "curses\/has-0": false,
+    "curses\/mask-0-0": "",
+    "curses\/mask-0-1": "",
+    "curses\/mask-0-2": "",
+    "curses\/mask-0-3": "",
+    "curses\/has-1": false,
+    "curses\/mask-1-0": "0",
+    "curses\/mask-1-1": "0",
+    "curses\/mask-1-2": "0",
+    "curses\/mask-1-3": "0",
+    "curses\/has-2": false,
+    "curses\/mask-2-0": "clean words",
+    "curses\/mask-2-1": "clean words",
+    "curses\/mask-2-2": "clean words",
+    "curses\/mask-2-3": "clean words",
+    "curses\/has-3": true,
+    "curses\/mask-3-0": "*******",
+    "curses\/mask-3-1": "#######",
+    "curses\/mask-3-2": "",
+    "curses\/mask-3-3": "xxxxxxxxxxxxxx",
+    "curses\/has-4": true,
+    "curses\/mask-4-0": "*******!",
+    "curses\/mask-4-1": "#######!",
+    "curses\/mask-4-2": "!",
+    "curses\/mask-4-3": "xxxxxxxxxxxxxx!",
+    "curses\/has-5": false,
+    "curses\/mask-5-0": "badwords",
+    "curses\/mask-5-1": "badwords",
+    "curses\/mask-5-2": "badwords",
+    "curses\/mask-5-3": "badwords",
+    "curses\/has-6": true,
+    "curses\/mask-6-0": "a ************* here",
+    "curses\/mask-6-1": "a ############# here",
+    "curses\/mask-6-2": "a  here",
+    "curses\/mask-6-3": "a xxxxxxxxxxxxxxxxxxxxxxxxxx here",
+    "curses\/has-7": true,
+    "curses\/mask-7-0": "*******",
+    "curses\/mask-7-1": "#######",
+    "curses\/mask-7-2": "",
+    "curses\/mask-7-3": "xxxxxxxxxxxxxx",
+    "curses\/has-8": true,
+    "curses\/mask-8-0": "**************",
+    "curses\/mask-8-1": "##############",
+    "curses\/mask-8-2": "",
+    "curses\/mask-8-3": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "curses\/has-9": true,
+    "curses\/mask-9-0": "a ****, *******.",
+    "curses\/mask-9-1": "a ####, #######.",
+    "curses\/mask-9-2": "a , .",
+    "curses\/mask-9-3": "a xxxxxxxx, xxxxxxxxxxxxxx.",
+    "curses\/has-10": true,
+    "curses\/mask-10-0": "*******\\nfoul",
+    "curses\/mask-10-1": "#######\\nfoul",
+    "curses\/mask-10-2": "\\nfoul",
+    "curses\/mask-10-3": "xxxxxxxxxxxxxx\\nfoul",
+    "curses\/getAllWords": [
+        "badword",
+        "foul"
+    ],
+    "curses\/getWordCount": 2,
+    "curses\/getDefaultMaskCharacter": "*",
+    "minify\/css": "p{color:red;margin:0}",
+    "minify\/js": "var answer=1+2;",
+    "minify\/html": "<div> Hello <b>world<\/b> <\/div>",
+    "minify\/all": "<div><style>p{color:red}<\/style><script>var a=1;<\/script><\/div>",
+    "minify\/tag-all": "<p>Hello<\/p>",
+    "minify\/tag-html": "<p>Hello<\/p>",
+    "minify\/tag-css": "p{color:red}",
+    "minify\/tag-js": "var a=1;",
+    "classnames\/inputs-0": "a b",
+    "classnames\/inputs-1": "card large blue",
+    "classnames\/inputs-2": "a 0 2",
+    "classnames\/inputs-3": "card",
+    "classnames\/inputs-4": "a",
+    "classnames\/inputs-5": "one two",
+    "classnames\/inputs-6": "",
+    "craft-excerptify\/0\/4\/0": "",
+    "craft-excerptify\/0\/4\/1": "",
+    "craft-excerptify\/0\/12\/0": "",
+    "craft-excerptify\/0\/12\/1": "",
+    "craft-excerptify\/0\/200\/0": "",
+    "craft-excerptify\/0\/200\/1": "",
+    "craft-excerptify\/1\/4\/0": "",
+    "craft-excerptify\/1\/4\/1": "Hell",
+    "craft-excerptify\/1\/12\/0": "Hello world",
+    "craft-excerptify\/1\/12\/1": "Hello world ",
+    "craft-excerptify\/1\/200\/0": "Hello world and more words.",
+    "craft-excerptify\/1\/200\/1": "Hello world and more words.",
+    "craft-excerptify\/2\/4\/0": "",
+    "craft-excerptify\/2\/4\/1": "Hell",
+    "craft-excerptify\/2\/12\/0": "Hello world",
+    "craft-excerptify\/2\/12\/1": "Hello world ",
+    "craft-excerptify\/2\/200\/0": "Hello world and more words.",
+    "craft-excerptify\/2\/200\/1": "Hello world and more words.",
+    "craft-excerptify\/3\/4\/0": "One,",
+    "craft-excerptify\/3\/4\/1": "One,",
+    "craft-excerptify\/3\/12\/0": "One, two!",
+    "craft-excerptify\/3\/12\/1": "One, two! th",
+    "craft-excerptify\/3\/200\/0": "One, two! three.",
+    "craft-excerptify\/3\/200\/1": "One, two! three.",
+    "craft-excerptify\/4\/4\/0": "",
+    "craft-excerptify\/4\/4\/1": "Unbr",
+    "craft-excerptify\/4\/12\/0": "Unbrokenword",
+    "craft-excerptify\/4\/12\/1": "Unbrokenword",
+    "craft-excerptify\/4\/200\/0": "Unbrokenword",
+    "craft-excerptify\/4\/200\/1": "Unbrokenword",
+    "craft-excerptify\/5\/4\/0": "",
+    "craft-excerptify\/5\/4\/1": "Résu",
+    "craft-excerptify\/5\/12\/0": "Résumé &amp;",
+    "craft-excerptify\/5\/12\/1": "Résumé &amp; wor",
+    "craft-excerptify\/5\/200\/0": "Résumé &amp; words",
+    "craft-excerptify\/5\/200\/1": "Résumé &amp; words",
+    "remarry\/0\/2": "One two three&nbsp;four",
+    "remarry\/0\/3": "One two&nbsp;three&nbsp;four",
+    "remarry\/1\/2": "One two three",
+    "remarry\/1\/3": "One two three",
+    "remarry\/2\/2": "<p>One two <em>three<\/em>&nbsp;four<\/p>",
+    "remarry\/2\/3": "<p>One two&nbsp;<em>three<\/em>&nbsp;four<\/p>",
+    "remarry\/3\/2": "<p>One two three&nbsp;four<br>Five six seven&nbsp;eight<\/p>",
+    "remarry\/3\/3": "<p>One two&nbsp;three&nbsp;four<br>Five six&nbsp;seven&nbsp;eight<\/p>",
+    "remarry\/4\/2": "one two well-known&nbsp;friend",
+    "remarry\/4\/3": "one two&nbsp;well-known&nbsp;friend",
+    "supersort\/asort\/0": {
+        "b": "Item2",
+        "a": "item1",
+        "d": "item1",
+        "z": "item10"
+    },
+    "supersort\/asort\/2": {
+        "b": "Item2",
+        "a": "item1",
+        "d": "item1",
+        "z": "item10"
+    },
+    "supersort\/asort\/1": {
+        "z": "item10",
+        "b": "Item2",
+        "a": "item1",
+        "d": "item1"
+    },
+    "supersort\/arsort\/0": {
+        "z": "item10",
+        "a": "item1",
+        "d": "item1",
+        "b": "Item2"
+    },
+    "supersort\/arsort\/2": {
+        "z": "item10",
+        "a": "item1",
+        "d": "item1",
+        "b": "Item2"
+    },
+    "supersort\/arsort\/1": {
+        "z": "item10",
+        "b": "Item2",
+        "a": "item1",
+        "d": "item1"
+    },
+    "supersort\/ksort\/0": {
+        "a": "item1",
+        "b": "Item2",
+        "d": "item1",
+        "z": "item10"
+    },
+    "supersort\/ksort\/2": {
+        "a": "item1",
+        "b": "Item2",
+        "d": "item1",
+        "z": "item10"
+    },
+    "supersort\/ksort\/1": {
+        "z": "item10",
+        "b": "Item2",
+        "a": "item1",
+        "d": "item1"
+    },
+    "supersort\/krsort\/0": {
+        "z": "item10",
+        "d": "item1",
+        "b": "Item2",
+        "a": "item1"
+    },
+    "supersort\/krsort\/2": {
+        "z": "item10",
+        "d": "item1",
+        "b": "Item2",
+        "a": "item1"
+    },
+    "supersort\/krsort\/1": {
+        "z": "item10",
+        "b": "Item2",
+        "a": "item1",
+        "d": "item1"
+    },
+    "supersort\/sort\/0": [
+        "Item2",
+        "item1",
+        "item1",
+        "item10"
+    ],
+    "supersort\/sort\/2": [
+        "Item2",
+        "item1",
+        "item1",
+        "item10"
+    ],
+    "supersort\/sort\/1": [
+        "item10",
+        "Item2",
+        "item1",
+        "item1"
+    ],
+    "supersort\/rsort\/0": [
+        "item10",
+        "item1",
+        "item1",
+        "Item2"
+    ],
+    "supersort\/rsort\/2": [
+        "item10",
+        "item1",
+        "item1",
+        "Item2"
+    ],
+    "supersort\/rsort\/1": [
+        "item10",
+        "Item2",
+        "item1",
+        "item1"
+    ],
+    "supersort\/natsort\/0": {
+        "b": "Item2",
+        "a": "item1",
+        "d": "item1",
+        "z": "item10"
+    },
+    "supersort\/natsort\/2": {
+        "b": "Item2",
+        "a": "item1",
+        "d": "item1",
+        "z": "item10"
+    },
+    "supersort\/natsort\/1": {
+        "b": "Item2",
+        "a": "item1",
+        "d": "item1",
+        "z": "item10"
+    },
+    "supersort\/natcasesort\/0": {
+        "a": "item1",
+        "d": "item1",
+        "b": "Item2",
+        "z": "item10"
+    },
+    "supersort\/natcasesort\/2": {
+        "a": "item1",
+        "d": "item1",
+        "b": "Item2",
+        "z": "item10"
+    },
+    "supersort\/natcasesort\/1": {
+        "a": "item1",
+        "d": "item1",
+        "b": "Item2",
+        "z": "item10"
+    },
+    "supersort\/sortas": {
+        "c": {
+            "rank": "item1"
+        },
+        "a": {
+            "rank": "item10"
+        },
+        "b": {
+            "rank": "item2"
+        }
+    },
+    "supersort\/rsortas": {
+        "b": {
+            "rank": "item2"
+        },
+        "a": {
+            "rank": "item10"
+        },
+        "c": {
+            "rank": "item1"
+        }
+    },
+    "supersort\/natsortas": {
+        "c": {
+            "rank": "item1"
+        },
+        "b": {
+            "rank": "item2"
+        },
+        "a": {
+            "rank": "item10"
+        }
+    },
+    "supersort\/natcasesortas": {
+        "c": {
+            "rank": "item1"
+        },
+        "b": {
+            "rank": "item2"
+        },
+        "a": {
+            "rank": "item10"
+        }
+    },
+    "supersort\/customordersortas": {
+        "b": {
+            "rank": "item2"
+        },
+        "a": {
+            "rank": "item10"
+        },
+        "c": {
+            "rank": "item1"
+        }
+    },
+    "supersort\/customordersort": {
+        "b": "first",
+        "a": "third",
+        "c": "second"
+    },
+    "supersort\/customorderksort": {
+        "b": "first",
+        "a": "third",
+        "c": "second"
+    },
+    "video-utils\/0\/getYoutubeId": "dQw4w9WgXcQ",
+    "video-utils\/0\/getVimeoId": "",
+    "video-utils\/0\/getVideoId": "dQw4w9WgXcQ",
+    "video-utils\/0\/isYoutube": true,
+    "video-utils\/0\/isVimeo": false,
+    "video-utils\/0\/generateYoutubeEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/0\/generateVideoEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/0\/generateYoutubeEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/0\/generateVideoEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/1\/getYoutubeId": "dQw4w9WgXcQ",
+    "video-utils\/1\/getVimeoId": "",
+    "video-utils\/1\/getVideoId": "dQw4w9WgXcQ",
+    "video-utils\/1\/isYoutube": true,
+    "video-utils\/1\/isVimeo": false,
+    "video-utils\/1\/generateYoutubeEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/1\/generateVideoEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/1\/generateYoutubeEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/1\/generateVideoEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/2\/getYoutubeId": "dQw4w9WgXcQ",
+    "video-utils\/2\/getVimeoId": "",
+    "video-utils\/2\/getVideoId": "dQw4w9WgXcQ",
+    "video-utils\/2\/isYoutube": true,
+    "video-utils\/2\/isVimeo": false,
+    "video-utils\/2\/generateYoutubeEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/2\/generateVideoEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/2\/generateYoutubeEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/2\/generateVideoEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/3\/getYoutubeId": "dQw4w9WgXcQ",
+    "video-utils\/3\/getVimeoId": "",
+    "video-utils\/3\/getVideoId": "dQw4w9WgXcQ",
+    "video-utils\/3\/isYoutube": true,
+    "video-utils\/3\/isVimeo": false,
+    "video-utils\/3\/generateYoutubeEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/3\/generateVideoEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/3\/generateYoutubeEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/3\/generateVideoEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/4\/getYoutubeId": "dQw4w9WgXcQ",
+    "video-utils\/4\/getVimeoId": "",
+    "video-utils\/4\/getVideoId": "dQw4w9WgXcQ",
+    "video-utils\/4\/isYoutube": true,
+    "video-utils\/4\/isVimeo": false,
+    "video-utils\/4\/generateYoutubeEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/4\/generateVideoEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/4\/generateYoutubeEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/4\/generateVideoEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/5\/getYoutubeId": "dQw4w9WgXcQ",
+    "video-utils\/5\/getVimeoId": "",
+    "video-utils\/5\/getVideoId": "dQw4w9WgXcQ",
+    "video-utils\/5\/isYoutube": true,
+    "video-utils\/5\/isVimeo": false,
+    "video-utils\/5\/generateYoutubeEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/5\/generateVideoEmbedUrl\/0": "https:\/\/www.youtube.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/5\/generateYoutubeEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/5\/generateVideoEmbedUrl\/1": "https:\/\/www.youtube-nocookie.com\/embed\/dQw4w9WgXcQ",
+    "video-utils\/6\/getYoutubeId": "",
+    "video-utils\/6\/getVimeoId": "123456789",
+    "video-utils\/6\/getVideoId": "123456789",
+    "video-utils\/6\/isYoutube": false,
+    "video-utils\/6\/isVimeo": true,
+    "video-utils\/6\/generateVimeoEmbedUrl\/0": "https:\/\/player.vimeo.com\/video\/123456789",
+    "video-utils\/6\/generateVideoEmbedUrl\/0": "https:\/\/player.vimeo.com\/video\/123456789",
+    "video-utils\/6\/generateVimeoEmbedUrl\/1": "https:\/\/player.vimeo.com\/video\/123456789?dnt=1",
+    "video-utils\/6\/generateVideoEmbedUrl\/1": "https:\/\/player.vimeo.com\/video\/123456789?dnt=1",
+    "video-utils\/7\/getYoutubeId": "",
+    "video-utils\/7\/getVimeoId": "123456789",
+    "video-utils\/7\/getVideoId": "123456789",
+    "video-utils\/7\/isYoutube": false,
+    "video-utils\/7\/isVimeo": true,
+    "video-utils\/7\/generateVimeoEmbedUrl\/0": "https:\/\/player.vimeo.com\/video\/123456789",
+    "video-utils\/7\/generateVideoEmbedUrl\/0": "https:\/\/player.vimeo.com\/video\/123456789",
+    "video-utils\/7\/generateVimeoEmbedUrl\/1": "https:\/\/player.vimeo.com\/video\/123456789?dnt=1",
+    "video-utils\/7\/generateVideoEmbedUrl\/1": "https:\/\/player.vimeo.com\/video\/123456789?dnt=1",
+    "video-utils\/8\/getYoutubeId": "",
+    "video-utils\/8\/getVimeoId": "",
+    "video-utils\/8\/getVideoId": "",
+    "video-utils\/8\/isYoutube": false,
+    "video-utils\/8\/isVimeo": false,
+    "video-utils\/9\/getYoutubeId": "",
+    "video-utils\/9\/getVimeoId": "",
+    "video-utils\/9\/getVideoId": "",
+    "video-utils\/9\/isYoutube": false,
+    "video-utils\/9\/isVimeo": false,
+    "datastone-obfuscate\/email\/0": "hello@example.com",
+    "datastone-obfuscate\/email\/1": "tést@example.com",
+    "datastone-obfuscate\/obfuscate\/0": "hello@example.com",
+    "datastone-obfuscate\/obfuscate\/1": "tést@example.com",
+    "empty-coalesce\/value-0": "\"fallback\"",
+    "empty-coalesce\/value-1": "\"fallback\"",
+    "empty-coalesce\/value-2": "\"fallback\"",
+    "empty-coalesce\/value-3": "\"fallback\"",
+    "empty-coalesce\/value-4": "0",
+    "empty-coalesce\/value-5": "\"0\"",
+    "empty-coalesce\/value-6": "\"yes\"",
+    "empty-coalesce\/value-7": "[1]",
+    "twig-toolbox\/configuration-0": "HELLO",
+    "twig-toolbox\/configuration-1": "5",
+    "twig-toolbox\/configuration-2": "hello",
+    "twig-toolbox\/configuration-3": "yes",
+    "twig-toolbox\/configuration-4": "Forest",
+    "twig-toolbox\/configuration-5": "13|31",
+    "svg-toolkit\/paint-currentColor": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 24 24\"><path d=\"M0 0\" fill=\"currentColor\" stroke=\"currentColor\"><\/path><path fill=\"none\"><\/path><\/svg>",
+    "svg-toolkit\/replace-currentColor": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 24 24\"><path d=\"M0 0\" fill=\"currentColor\" stroke=\"blue\"><\/path><path fill=\"none\"><\/path><\/svg>",
+    "svg-toolkit\/paint-#123456": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 24 24\"><path d=\"M0 0\" fill=\"#123456\" stroke=\"#123456\"><\/path><path fill=\"none\"><\/path><\/svg>",
+    "svg-toolkit\/replace-#123456": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 24 24\"><path d=\"M0 0\" fill=\"#123456\" stroke=\"blue\"><\/path><path fill=\"none\"><\/path><\/svg>",
+    "svg-toolkit\/addClass": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"icon\" viewBox=\"0 0 24 24\"><path d=\"M0 0\" fill=\"red\" stroke=\"blue\"><\/path><path fill=\"none\"><\/path><\/svg>",
+    "svg-toolkit\/addRoleImg": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" role=\"img\" viewBox=\"0 0 24 24\"><path d=\"M0 0\" fill=\"red\" stroke=\"blue\"><\/path><path fill=\"none\"><\/path><\/svg>",
+    "svg-toolkit\/title-Status": [
+        "Status",
+        true,
+        2
+    ],
+    "svg-toolkit\/title-A simple title": [
+        "A simple title",
+        true,
+        2
+    ],
+    "svg-toolkit\/xml-declaration": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 24 24\"><path fill=\"red\" stroke=\"blue\" d=\"M0 0\"\/><path fill=\"none\"\/><\/svg>",
+    "inline-svg\/native--0": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 24 24\" class=\"icon\"><script>alert(1)<\/script><path fill=\"red\" d=\"M0 0h24v24H0z\"\/><\/svg>",
+    "inline-svg\/native--1": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 24 24\" class=\"icon\">\n  <path fill=\"red\" d=\"M0 0h24v24H0z\"\/>\n<\/svg>",
+    "inline-svg\/native-custom-0": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 24 24\" class=\"icon custom\"><script>alert(1)<\/script><path fill=\"red\" d=\"M0 0h24v24H0z\"\/><\/svg>",
+    "inline-svg\/native-custom-1": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" viewBox=\"0 0 24 24\" class=\"icon custom\">\n  <path fill=\"red\" d=\"M0 0h24v24H0z\"\/>\n<\/svg>",
+    "table-of-contents\/0\/0": [
+        {
+            "text": "Start",
+            "id": "start",
+            "level": 1,
+            "hash": "#start"
+        },
+        {
+            "text": "Detail",
+            "id": "detail",
+            "level": 2,
+            "hash": "#detail"
+        },
+        {
+            "text": "More",
+            "id": "more",
+            "level": 3,
+            "hash": "#more"
+        }
+    ],
+    "table-of-contents\/0\/1": [
+        {
+            "text": "Start",
+            "id": "start",
+            "level": 1,
+            "hash": "#start"
+        },
+        {
+            "text": "Detail",
+            "id": "detail",
+            "level": 2,
+            "hash": "#detail"
+        },
+        {
+            "text": "More",
+            "id": "more",
+            "level": 3,
+            "hash": "#more"
+        }
+    ],
+    "table-of-contents\/1\/0": [
+        {
+            "text": "Résumé <em>One<\/em>",
+            "id": "resume-one",
+            "level": 2,
+            "hash": "#resume-one"
+        },
+        {
+            "text": "Next",
+            "id": "next",
+            "level": 2,
+            "hash": "#next"
+        }
+    ],
+    "table-of-contents\/1\/1": [
+        {
+            "text": "Résumé One",
+            "id": "resume-one",
+            "level": 2,
+            "hash": "#resume-one"
+        },
+        {
+            "text": "Next",
+            "id": "next",
+            "level": 2,
+            "hash": "#next"
+        }
+    ],
+    "table-of-contents\/2\/0": [],
+    "table-of-contents\/2\/1": [],
+    "obfuscator\/enkodeFilter\/0": [
+        "Hello world"
+    ],
+    "obfuscator\/enkodeFilter\/1": [
+        [
+            "p",
+            [],
+            [
+                "hello@example.com"
+            ]
+        ]
+    ],
+    "obfuscator\/enkodeFilter\/2": [
+        [
+            "a",
+            {
+                "class": "mail",
+                "href": "mailto:team@example.com?subject=Hi"
+            },
+            [
+                "Contact team"
+            ]
+        ]
+    ],
+    "obfuscator\/enkodeEmailsFilter\/0": [
+        "Hello world"
+    ],
+    "obfuscator\/enkodeEmailsFilter\/1": [
+        [
+            "p",
+            [],
+            [
+                [
+                    "a",
+                    {
+                        "href": "mailto:hello@example.com"
+                    },
+                    [
+                        "hello@example.com"
+                    ]
+                ]
+            ]
+        ]
+    ],
+    "obfuscator\/enkodeEmailsFilter\/2": [
+        [
+            "a",
+            {
+                "class": "mail",
+                "href": "mailto:team@example.com?subject=Hi"
+            },
+            [
+                "Contact team"
+            ]
+        ]
+    ],
+    "obfuscator\/enkodeMailtosFilter\/0": [
+        "Hello world"
+    ],
+    "obfuscator\/enkodeMailtosFilter\/1": [
+        [
+            "p",
+            [],
+            [
+                "hello@example.com"
+            ]
+        ]
+    ],
+    "obfuscator\/enkodeMailtosFilter\/2": [
+        [
+            "a",
+            {
+                "class": "mail",
+                "href": "mailto:team@example.com?subject=Hi"
+            },
+            [
+                "Contact team"
+            ]
+        ]
+    ],
+    "obfuscator\/enkodePlaintextEmailsFilter\/0": [
+        "Hello world"
+    ],
+    "obfuscator\/enkodePlaintextEmailsFilter\/1": [
+        [
+            "p",
+            [],
+            [
+                [
+                    "a",
+                    {
+                        "href": "mailto:hello@example.com"
+                    },
+                    [
+                        "hello@example.com"
+                    ]
+                ]
+            ]
+        ]
+    ],
+    "obfuscator\/enkodePlaintextEmailsFilter\/2": [
+        [
+            "a",
+            {
+                "class": "mail",
+                "href": "mailto:team@example.com?subject=Hi"
+            },
+            [
+                "Contact team"
+            ]
+        ]
+    ],
+    "minify\/disableTemplateMinifying": "<p>  Spaced  <\/p>",
+    "minify\/disableDevModeMinifying": "<p>  Spaced  <\/p>",
+    "craft-excerptify\/tags-0-0-0": "One, <em>two<\/em>",
+    "craft-excerptify\/tags-0-0-1": "One, <em>two<\/em>",
+    "craft-excerptify\/tags-0-1-0": "One, <em>two<\/em> thr",
+    "craft-excerptify\/tags-0-1-1": "One, <em>two<\/em> thr",
+    "craft-excerptify\/tags-1-0-0": "<p>One, <em>two<\/em><\/p>",
+    "craft-excerptify\/tags-1-0-1": "<p>One, <em>two<\/em><\/p>",
+    "craft-excerptify\/tags-1-1-0": "<p>One, <em>two<\/em> thr<\/p>",
+    "craft-excerptify\/tags-1-1-1": "<p>One, <em>two<\/em> thr<\/p>",
+    "remarry\/options-1-1": "One two well‑known&nbsp;friend",
+    "remarry\/options-1-0": "One two well-known&nbsp;friend",
+    "remarry\/options-0-1": "One  two well‑known&nbsp;friend",
+    "remarry\/options-0-0": "One  two well-known&nbsp;friend",
+    "twig-toolbox\/callable-0": "8",
+    "twig-toolbox\/callable-1": "6",
+    "twig-toolbox\/callable-2": "12",
+    "datastone-obfuscate\/mailto-0": [
+        [
+            "a",
+            {
+                "class": "mail",
+                "href": "mailto:hello@example.com",
+                "title": "Contact"
+            },
+            [
+                "hello@example.com"
+            ]
+        ]
+    ],
+    "datastone-obfuscate\/mailto-1": [
+        [
+            "a",
+            {
+                "class": "mail",
+                "href": "mailto:hello@example.com",
+                "title": "Contact"
+            },
+            [
+                "Contact"
+            ]
+        ]
+    ],
+    "datastone-obfuscate\/mailto-2": [
+        [
+            "a",
+            {
+                "class": "mail",
+                "href": "mailto:hello@example.com",
+                "title": "Contact"
+            },
+            [
+                "A \"quote\""
+            ]
+        ]
+    ],
+    "datastone-obfuscate\/attributes": " class=\"mail\" title=\"Contact\"",
+    "datastone-obfuscate\/entities": "&lt;b&gt;Text &amp; &quot;quotes&quot;&lt;\/b&gt;",
+    "svg-toolkit\/combined-0": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"icon\" role=\"img\">\n  <path fill=\"green\"><\/path>\n<\/svg>",
+    "svg-toolkit\/combined-1": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"icon\" role=\"img\">\n  <path fill=\"green\"><\/path>\n<\/svg>",
+    "supersort\/uasort": {
+        "b": 1,
+        "c": 2,
+        "a": 3
+    },
+    "supersort\/uasortas": {
+        "b": {
+            "rank": 1
+        },
+        "c": {
+            "rank": 2
+        },
+        "a": {
+            "rank": 3
+        }
+    },
+    "supersort\/shuffle": [
+        3,
+        1,
+        2
+    ],
+    "video-utils\/live-chat": "https:\/\/www.youtube.com\/live_chat?v=dQw4w9WgXcQ&embed_domain=example.test",
+    "inline-svg\/namespace-0": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"override\" viewBox=\"0 0 24 24\" width=\"24\">\n  <path d=\"M0 0h24v24H0z\" fill=\"red\"><\/path>\n<\/svg>",
+    "inline-svg\/namespace-1": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"override\" viewBox=\"0 0 24 24\" width=\"24\">\n  <path d=\"M0 0h24v24H0z\" fill=\"red\"><\/path>\n<\/svg>",
+    "inline-svg\/asset-adapter": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"icon\">\n  <path fill=\"red\"><\/path>\n<\/svg>",
+    "svg-toolkit\/asset-adapter": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" role=\"img\">\n  <path fill=\"red\"><\/path>\n<\/svg>",
+    "svg-toolkit\/svgColor": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\">\n  <path fill=\"blue\"><\/path>\n<\/svg>",
+    "svg-toolkit\/svgReplaceColor": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\">\n  <path fill=\"blue\"><\/path>\n<\/svg>",
+    "svg-toolkit\/svgTitle": [
+        "Status",
+        true,
+        1
+    ]
+}

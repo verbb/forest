@@ -1,0 +1,7 @@
+{% set disableTemplateMinifying = false %}
+{% set disableDevModeMinifying = true %}
+{% set enabled = not disableTemplateMinifying and not (disableDevModeMinifying and craft.app.config.general.devMode) %}
+{% apply minify('all', {}, enabled)|raw %}
+    <p>{{ 'Hello <world>' }}</p>
+    <style>p { color: navy; }</style>
+{% endapply %}

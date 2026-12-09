@@ -1,0 +1,151 @@
+[
+    {
+        "title": "Get Started",
+        "collapsable": false,
+        "children": [
+            "get-started/installation-setup",
+            "get-started/requirements",
+            "get-started/configuration",
+            "get-started/privacy-data",
+            "get-started/other-plugins"
+        ]
+    },
+    {
+        "title": "Feature Tour",
+        "collapsable": false,
+        "children": [
+            "feature-tour/usage"
+        ]
+    },
+    {
+        "title": "Template Guides",
+        "collapsable": false,
+        "children": [
+            {
+                "title": "Text",
+                "collapsable": true,
+                "children": [
+                    "template-guides/strings",
+                    "template-guides/regex",
+                    "template-guides/text-statistics",
+                    "template-guides/typography",
+                    "template-guides/hyphenation",
+                    "template-guides/word-detection-and-masking"
+                ]
+            },
+            {
+                "title": "HTML and SVG",
+                "collapsable": true,
+                "children": [
+                    "template-guides/html",
+                    "template-guides/svg",
+                    "template-guides/minification",
+                    "template-guides/obfuscation"
+                ]
+            },
+            {
+                "title": "Colours and CSS",
+                "collapsable": true,
+                "children": [
+                    "template-guides/colours",
+                    "template-guides/css-classes"
+                ]
+            },
+            {
+                "title": "Data and Values",
+                "collapsable": true,
+                "children": [
+                    "template-guides/collections",
+                    "template-guides/tests",
+                    "template-guides/formats"
+                ]
+            },
+            {
+                "title": "Numbers",
+                "collapsable": true,
+                "children": [
+                    "template-guides/numbers",
+                    "template-guides/units"
+                ]
+            },
+            {
+                "title": "Date and Time",
+                "collapsable": true,
+                "children": [
+                    "template-guides/dates-and-schedules",
+                    "template-guides/calendar-links"
+                ]
+            },
+            {
+                "title": "URLs",
+                "collapsable": true,
+                "children": [
+                    "template-guides/urls-and-paths",
+                    "template-guides/media-urls"
+                ]
+            },
+            "template-guides/empty-coalescing",
+            "template-guides/phone-numbers",
+            "template-guides/device-detection"
+        ]
+    },
+    {
+        "title": "Developers",
+        "collapsable": false,
+        "children": [
+            "developers/project-extensions",
+            "developers/console-commands"
+        ]
+    },
+    {
+        "title": "Reference",
+        "collapsable": false,
+        "children": [
+            "reference/functions-filters-and-tests"
+        ]
+    },
+    {
+        "title": "User Guides",
+        "collapsable": false,
+        "children": [
+            {
+                "title": "Text",
+                "collapsable": true,
+                "children": [
+                    "user-guides/content-labels-and-heading-hierarchy",
+                    "user-guides/article-readability",
+                    "user-guides/hyphenated-content",
+                    "user-guides/screening-submitted-text"
+                ]
+            },
+            {
+                "title": "HTML and SVG",
+                "collapsable": true,
+                "children": [
+                    "user-guides/article-navigation",
+                    "user-guides/transforming-article-content",
+                    "user-guides/compact-markup",
+                    "user-guides/styled-email-content",
+                    "user-guides/markdown-content-exports"
+                ]
+            },
+            "user-guides/colour-and-svg",
+            "user-guides/filter-a-product-list-with-fallback-labels",
+            "user-guides/product-measurements",
+            {
+                "title": "Date and Time",
+                "collapsable": true,
+                "children": [
+                    "user-guides/event-windows",
+                    "user-guides/business-schedules",
+                    "user-guides/regional-business-days",
+                    "user-guides/calendar-links"
+                ]
+            },
+            "user-guides/video-cards-and-display-fallbacks",
+            "user-guides/contact-phone-numbers",
+            "user-guides/device-download-hints",
+            "user-guides/safe-project-extensions"
+        ]
+    }
+]

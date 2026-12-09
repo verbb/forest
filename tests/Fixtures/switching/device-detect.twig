@@ -1,0 +1,3 @@
+{% set ua = craft.app.request.userAgent ?? '' %}
+{% set visitor = forest.device_info(ua) %}
+{{ visitor.phone ? 'Phone' : 'Other device' }}

@@ -1,0 +1,17 @@
+{
+    "name": "forest",
+    "version": "1.0.0",
+    "private": true,
+    "workspaces": [
+        "docs"
+    ],
+    "scripts": {
+        "dev:plugin-docs": "npm run docs:dev --prefix docs"
+    },
+    "overrides": {
+        "vitepress": {
+            "vite": "6.4.5"
+        },
+        "postcss-selector-parser": "^7.1.6"
+    }
+}

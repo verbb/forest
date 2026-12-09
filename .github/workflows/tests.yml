@@ -1,0 +1,142 @@
+---
+name: Tests
+'on':
+  pull_request: 
+  workflow_dispatch: 
+permissions:
+  contents: read
+jobs:
+  craft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        lane:
+        - default
+        - minimum
+        - current
+    steps:
+    - uses: actions/checkout@v5
+    - uses: "./.github/actions/setup-test-runtime"
+      with:
+        php-version: '8.3'
+        docroot: tests/runtime/web
+    - name: Clean-install full suite
+      env:
+        FOREST_LANE: "${{ matrix.lane }}"
+      run: |
+        if [ "$FOREST_LANE" = default ]; then
+          ddev test --suite=all
+        else
+          ddev test-matrix "$FOREST_LANE" --suite=all
+        fi
+    - name: Generate examples and run scoped mutation checks
+      if: matrix.lane == 'default'
+      run: |
+        ddev exec --raw -- php tests/runtime/examples.php
+        ddev exec --raw -- php tests/runtime/mutations.php
+    - name: Test diagnostics
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: test-diagnostics-${{ matrix.lane }}
+        include-hidden-files: true
+        path: |-
+          .cache/verbb-tests/*.log
+          .cache/verbb-tests/*.json
+          .cache/verbb-tests/junit.xml
+          .cache/verbb-tests/app/storage/logs/
+          .cache/forest-matrix/*/.cache/verbb-tests/*.json
+          .cache/forest-matrix/*/.cache/verbb-tests/*.log
+          .cache/forest-mutations/*.log
+          .cache/forest-mutations/results.json
+          .cache/forest-examples/
+
+          .cache/verbb-tests/events.log
+          .cache/verbb-tests/interpreter.json
+          .cache/verbb-tests/tested-inputs.json
+  documentation-dependencies:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+    - uses: actions/checkout@v5
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 22.19.0
+        cache: npm
+    - run: npm ci
+    - run: npm audit --audit-level=moderate
+  pest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+    - uses: actions/checkout@v5
+    - uses: "./.github/actions/setup-test-runtime"
+      with:
+        php-version: '8.3'
+        docroot: tests/runtime/web
+    - name: Full PHP suite
+      run: bash .github/scripts/run-ci.sh "8.3" "${{ matrix.order }}"
+    - name: Test diagnostics
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: php-8.3-${{ matrix.order }}
+        include-hidden-files: true
+        path: |-
+          .cache/verbb-tests/*.json
+          .cache/verbb-tests/*.log
+          .cache/verbb-tests/junit.xml
+          .cache/verbb-tests/app/storage/logs/
+          .cache/verbb-tests/events.log
+          .cache/verbb-tests/interpreter.json
+          .cache/verbb-tests/tested-inputs.json
+    strategy:
+      fail-fast: false
+      matrix:
+        order:
+        - default
+        - random
+    name: PHP 8.3 (${{ matrix.order }})
+  pest-minimum:
+    name: PHP 8.2.0 (${{ matrix.order }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        order:
+        - default
+        - random
+    steps:
+    - uses: actions/checkout@v5
+    - uses: "./.github/actions/setup-test-runtime"
+      with:
+        php-version: 8.2.0
+        docroot: tests/runtime/web
+    - name: Verify exact minimum interpreter and integration lock
+      run: |
+        ddev exec --service php-minimum --raw -- php -r 'echo PHP_VERSION, PHP_EOL; exit(PHP_VERSION === "8.2.0" ? 0 : 1);'
+        ddev exec --service php-minimum --raw -- php .github/scripts/check-runtime-lock.php
+    - name: Clean-install integration and performance tests
+      run: bash .github/scripts/run-ci.sh "8.2.0" "${{ matrix.order }}" --fail-on-skipped
+    - name: Verify installed dependency platform requirements
+      run: ddev exec --service php-minimum --raw -- composer check-platform-reqs --working-dir=.cache/verbb-tests/app --no-plugins
+    - name: Test diagnostics
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: php-8.2.0-${{ matrix.order }}
+        include-hidden-files: true
+        path: |-
+          .cache/verbb-tests/latest.log
+          .cache/verbb-tests/junit.xml
+          .cache/verbb-tests/result.json
+          .cache/verbb-tests/app/composer.json
+          .cache/verbb-tests/app/composer.lock
+          .cache/verbb-tests/app/storage/logs/
+
+          .cache/verbb-tests/events.log
+          .cache/verbb-tests/interpreter.json
+          .cache/verbb-tests/tested-inputs.json

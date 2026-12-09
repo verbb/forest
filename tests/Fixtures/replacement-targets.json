@@ -1,0 +1,121 @@
+[
+  {
+    "source": "twig-toolbox",
+    "package": "oofbar/craft-twig-toolbox",
+    "version": "dev-main",
+    "handle": "twig-toolbox",
+    "class": "oofbar\\twigtoolbox\\TwigToolbox"
+  },
+  {
+    "source": "craft-excerptify",
+    "package": "belniakmedia/craft-excerptify",
+    "version": "5.0.3",
+    "handle": "craft-excerptify",
+    "class": "belniakmedia\\craftExcerptify\\ExcerptifyTwigFilter"
+  },
+  {
+    "source": "obfuscator",
+    "package": "miranj/craft-obfuscator",
+    "version": "1.2.0",
+    "handle": "obfuscator",
+    "class": "miranj\\obfuscator\\Obfuscator"
+  },
+  {
+    "source": "datastone-obfuscate",
+    "package": "datastone/craft-obfuscate",
+    "version": "1.1.0",
+    "handle": "datastone-obfuscate",
+    "class": null
+  },
+  {
+    "source": "remarry",
+    "package": "belniakmedia/remarry-twig-filter",
+    "version": "2.2.0",
+    "handle": "remarry-twig-filter",
+    "class": "belniakmedia\\remarrytwigfilter\\RemarryTwigFilter"
+  },
+  {
+    "source": "empty-coalesce",
+    "package": "nystudio107/craft-emptycoalesce",
+    "version": "5.0.1",
+    "handle": "empty-coalesce",
+    "class": "nystudio107\\emptycoalesce\\EmptyCoalesce"
+  },
+  {
+    "source": "supersort",
+    "package": "topshelfcraft/supersort",
+    "version": "5.1.0",
+    "handle": "supersort",
+    "class": "TopShelfCraft\\SuperSort\\SuperSort"
+  },
+  {
+    "source": "curses",
+    "package": "simplygoodwork/curses",
+    "version": "1.0.0",
+    "handle": "curses",
+    "class": "simplygoodwork\\curses\\Plugin"
+  },
+  {
+    "source": "video-utils",
+    "package": "aodihis/video-utils",
+    "version": "3.0.2",
+    "handle": "video-utils",
+    "class": "aodihis\\videoutils\\VideoUtils"
+  },
+  {
+    "source": "inline-svg",
+    "package": "clubstudioltd/craft-inline-svg",
+    "version": "2.1.0",
+    "handle": "inlinesvg",
+    "class": "club\\inlinesvg\\InlineSvg"
+  },
+  {
+    "source": "svg-toolkit",
+    "package": "solvras/craft-svg-toolkit",
+    "version": "dev-main",
+    "handle": "svg-toolkit",
+    "class": "solvras\\craftsvgtoolkit\\SvgToolkit"
+  },
+  {
+    "source": "table-of-contents",
+    "package": "craftsnippets/table-of-contents",
+    "version": "3.0.0",
+    "handle": "table-of-contents",
+    "class": "craftsnippets\\tableofcontents\\TableOfContents"
+  },
+  {
+    "source": "minify",
+    "package": "nystudio107/craft-minify",
+    "version": "5.0.0",
+    "handle": "minify",
+    "class": "nystudio107\\minify\\Minify"
+  },
+  {
+    "source": "classnames",
+    "package": "viget/craft-classnames",
+    "version": "3.0.0",
+    "handle": "classnames",
+    "class": "viget\\classnames\\Classnames"
+  },
+  {
+    "source": "device-detect",
+    "package": "leowebguy/device-detect",
+    "version": "3.1",
+    "handle": "device-detect",
+    "class": "leowebguy\\devicedetect\\Detect"
+  },
+  {
+    "source": "mobile-detect",
+    "package": "superbig/craft3-mobiledetect",
+    "version": "dev-main",
+    "handle": "mobile-detect",
+    "class": "superbig\\mobiledetect\\MobileDetect"
+  },
+  {
+    "source": "anchors",
+    "package": "craftcms/anchors",
+    "version": "dev-main",
+    "handle": "anchors",
+    "dependencyOnly": true
+  }
+]
